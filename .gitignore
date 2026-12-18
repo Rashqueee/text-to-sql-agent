@@ -14,6 +14,7 @@ __pycache__/
 *$py.class
 *.so
 .python-version
+.pytest_cache/
 
 # Distribution and packaging
 build/
@@ -38,12 +39,20 @@ Thumbs.db
 Desktop.ini
 .DS_Store
 
-# Thesis drafts and temporary license files
+# Thesis drafts, documentation, and temporary files
 docs/
 .licenses/
+tes.md
 
 # Project datasets and local databases
 data/
 
+# Generated experiment results
+/results/
+
+# Local scratch notebooks
+notebooks/notebook.ipynb
+
 # Tool-specific and AI agent files
 .claude/
+AGENTS.md
